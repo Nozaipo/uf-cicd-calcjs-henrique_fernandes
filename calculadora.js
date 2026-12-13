@@ -29,6 +29,9 @@ function divide(a, b) {
 // Exportar as funções
 module.exports = {
     add,
-    subtract
+    subtract,
+    multiply,
+    power,
+    divide
 };
 
